@@ -1,0 +1,7 @@
+{
+  "name": "GlowGuide AI",
+  "description": "Personalized skincare analysis and routine recommendations powered by AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

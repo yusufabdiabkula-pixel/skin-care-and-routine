@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, sans-serif;
+  --color-brand-coral: #ff7e67;
+  --color-brand-mint: #a8e6cf;
+  --color-brand-yellow: #ffd3b6;
+  --color-brand-lavender: #dcedc1;
+  --color-brand-purple: #9b59b6;
+  --color-brand-blue: #3498db;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fafafa] text-slate-800 font-sans antialiased overflow-x-hidden;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-xl border border-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.05)];
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-coral to-brand-purple;
+}
+
+.blob {
+  @apply absolute rounded-full mix-blend-multiply filter blur-3xl opacity-30;
+}
